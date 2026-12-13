@@ -17,6 +17,7 @@
         "com.webos.service.downloadmanager/filesysStatusCheck"
     ],
     "download.operation": [
+        "com.webos.service.downloadmanager/deleteDownloadedFile",
         "com.webos.service.downloadmanager/download",
         "com.webos.service.downloadmanager/downloadStatusQuery",
         "com.webos.service.downloadmanager/getAllHistory",
